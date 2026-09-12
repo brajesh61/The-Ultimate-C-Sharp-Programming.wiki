@@ -1,17 +1,11 @@
 ```markdown
-<div align="center">
-
 # ⚡ 🌐 THE ULTIMATE C# PROGRAMMING WIKI 🌐 ⚡
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C%23_.NET_8.0-ff007f?style=for-the-badge&logo=csharp&logoColor=00f5ff" alt="C# Version" />
-  <img src="https://img.shields.io/badge/Status-Active_Mastery-00f5ff?style=for-the-badge&logo=codeforces&logoColor=ff007f" alt="Status" />
-  <img src="https://img.shields.io/badge/Theme-Synthwave_Neon-ff00ff?style=for-the-badge&logo=visualstudiocode&logoColor=00f5ff" alt="Theme" />
-</p>
+![C# Version](https://img.shields.io/badge/Language-C%23_.NET_8.0-ff007f?style=for-the-badge&logo=csharp&logoColor=00f5ff)
+![Status](https://img.shields.io/badge/Status-Active_Mastery-00f5ff?style=for-the-badge&logo=codeforces&logoColor=ff007f)
+![Theme](https://img.shields.io/badge/Theme-Synthwave_Neon-ff00ff?style=for-the-badge&logo=visualstudiocode&logoColor=00f5ff)
 
-### 🌆 *Level Up Your C# Mastery in full Neon Glow* 🌆
-
-</div>
+### *🌆 Level Up Your C# Mastery in full Neon Glow 🌆*
 
 ---
 
@@ -28,9 +22,9 @@
 
 > **Welcome to the Grid.** This wiki serves as the central neural node for **The Ultimate C# Programming** repository. Engineered to turn core .NET concepts into executable power.
 
-- 🔮 **Hands-on Practice:** Real-world C# implementations covering syntax, object-oriented principles, and modular architecture.
-- ⚡ **Automated Validation:** Every project unit inside this repository is dynamically verified via **GitHub Actions** CI workflows.
-- 🌆 **Structured Progression:** Seamless journey from foundational logic to production-ready console software.
+* 🔮 **Hands-on Practice:** Real-world C# implementations covering syntax, object-oriented principles, and modular architecture.
+* ⚡ **Automated Validation:** Every project unit inside this repository is dynamically verified via **GitHub Actions** CI workflows.
+* 🌆 **Structured Progression:** Seamless journey from foundational logic to production-ready console software.
 
 ---
 
@@ -82,6 +76,6 @@ This node utilizes **GitHub Actions** to automatically build and compile all pro
 
 ---
 
-Built with ⚡ for .NET Developers • Keep Coding in the Grid
+*Built with ⚡ for .NET Developers • Keep Coding in the Grid*
 
----
+```
